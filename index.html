@@ -1,11 +1,11 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f5">
-  <meta name="description" content="Zhongyi Luo's research in embodied AI, robot learning, and real-world evaluation of robot foundation models.">
-  <title>Zhongyi Luo · Robotics Research</title>
+  <meta name="description" content="Luo Zhongyi's research in embodied AI, robot learning, and real-world evaluation of robot foundation models.">
+  <title>Luo Zhongyi 骆中奕 · Robotics Research</title>
   <link rel="stylesheet" href="./style.css">
 </head>
 <body id="top">
@@ -13,24 +13,34 @@
   <main>
     <header class="profile">
       <div class="portrait">
-        <img src="./assets/zhongyi-luo.jpg" alt="Zhongyi Luo at the coast at sunset">
+        <img src="./assets/zhongyi-luo.jpg" alt="Luo Zhongyi at the coast at sunset">
       </div>
-      <h1>Zhongyi Luo</h1>
-      <p class="affiliation">M.Comp. student at NTU <span>·</span> Research intern at <a href="https://magiclab-nus.github.io/">MAGIC Lab, NUS</a></p>
-      <p class="bio">My research interests lie in embodied AI and robot learning, particularly how intelligent robotic systems can generalize and operate reliably in the real world. I’m also interested in agentic robotics and physical intelligence.</p>
-      <div class="links"><a href="mailto:zhongyi.luo@u.nus.edu">Email</a><a href="https://github.com/LuoZYi">GitHub</a></div>
+      <h1>Luo Zhongyi <span lang="zh-Hans">骆中奕</span></h1>
+      <p class="affiliation">Master's student in Applied AI at NTU <span>·</span> Research Intern at <a href="https://magiclab-nus.github.io/">MAGIC Lab, NUS</a></p>
+      <div class="bio">
+        <p>My research interests lie in embodied AI, robot learning, and physical intelligence, with a particular focus on developing robotic systems that can generalize and adapt to open-ended, real-world environments.</p>
+        <p>Through my work on RoboColosseum, I have gained hands-on experience evaluating robot foundation models and embodied agents in diverse real-world scenarios. These experiences have motivated my interest in understanding the capabilities and limitations of current robotic systems, particularly in perception, reasoning, and physical interaction.</p>
+        <p>I am especially interested in agentic robotics and how robots can integrate learned motor skills, active perception, memory, and reasoning to solve unfamiliar tasks and adapt through interaction with the physical world.</p>
+      </div>
+      <div class="links">
+        <a href="https://github.com/LuoZYi">GitHub</a>
+        <a href="https://www.linkedin.com/in/zhongyi-luo-7ba37124a/">LinkedIn</a>
+        <span>Email: zhongyi.luo@u.nus.edu</span>
+      </div>
     </header>
 
     <section id="publications">
-      <h2>Selected Publications</h2>
+      <h2>Publications &amp; Preprints</h2>
       <article class="paper">
         <!-- Figure 1 from arXiv:2611.02497v1. -->
         <img src="./assets/robocolosseum.webp" alt="Overview figure from the RoboColosseum paper">
         <div>
           <h3><a href="https://arxiv.org/abs/2611.02497">RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild</a></h3>
-          <p class="authors">Tan Sang Nguyen, Yi Ru Wang, Shailesh Shailesh, …, <strong>Zhongyi Luo</strong>, …, Jiafei Duan</p>
+          <p class="authors">Tan Sang Nguyen*, Yi Ru Wang*, Shailesh Shailesh*, …, <strong>Zhongyi Luo</strong>, …, Jiafei Duan</p>
+          <details><summary>Full author list</summary><p class="authors">Tan Sang Nguyen*, Yi Ru Wang*, Shailesh Shailesh*, Gang Yang, Jiamo Hu, Jianuo Jiang, Haoquan Fang, Zhongzheng Ren, <strong>Zhongyi Luo</strong>, Ian Chong, Aaron Tung, Santiago Pravisani, Minghui Lin, Yao Mo, Ishneet Singh, Benjamin Tee, Harold Soh, Siddhartha Srinivasa, Dieter Fox, David Hsu, Haoming Song, Maxime Ellerbach, Thomas Wolf, Pepijn Kooijmans, Ruijie He, Michael Cho, Jiafei Duan <small>(*equal contribution)</small></p></details>
           <p class="venue">arXiv preprint, 2026</p>
-          <div class="links"><a href="https://arxiv.org/abs/2611.02497">Paper</a><a href="https://robocolosseum.ai/">Project</a></div>
+          <p class="contribution">Contributed to real-world policy evaluation, robot deployment, and evaluation infrastructure at the NUS site.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2611.02497">Paper</a><a href="https://robocolosseum.ai/">Project</a><a href="https://github.com/RoboColosseum">Code</a></div>
         </div>
       </article>
       <article class="paper">
@@ -40,7 +50,8 @@
           <h3><a href="https://arxiv.org/abs/2611.23499">BiCAT: Bimanual Coordination Action Tokenization</a></h3>
           <p class="authors">Xuanwei Liu, Guipu Cao, <strong>Zhongyi Luo</strong>, Jiafei Duan</p>
           <p class="venue">arXiv preprint, 2026</p>
-          <div class="links"><a href="https://arxiv.org/abs/2611.23499">Paper</a></div>
+          <p class="contribution">Developed the SO-101 data collection pipeline and collected manipulation demonstrations on SO-101 and bimanual YAM platforms.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2611.23499">Paper</a><a href="https://magiclab-nus.github.io/BiCAT/">Project</a><a href="https://github.com/MAGICLAB-NUS/BiCAT">Code</a></div>
         </div>
       </article>
       <article class="paper">
@@ -49,33 +60,23 @@
           <h3><a href="https://arxiv.org/abs/2609.12641">Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models</a></h3>
           <p class="authors">Jianman Lin*, Shailesh Shailesh*, <strong>Zhongyi Luo</strong>, Jiafei Duan <small>(*equal contribution)</small></p>
           <p class="venue">arXiv preprint, 2026</p>
+          <p class="contribution">Contributed to bimanual robot demonstrations and real-world evaluation under visual distribution shifts.</p>
           <div class="links"><a href="https://arxiv.org/abs/2609.12641">Paper</a><a href="https://magiclab-nus.github.io/LIT/">Project</a><a href="https://github.com/MAGICLAB-NUS/LIT">Code</a></div>
         </div>
       </article>
     </section>
 
-    <section id="research">
-      <h2>Selected Research</h2>
-      <div id="projects" class="notes">
-        <article>
-          <h3>Real-world evaluation of robot foundation models</h3>
-          <p>At MAGIC Lab, advised by Prof. Jiafei Duan, I help run the NUS RoboColosseum site. I maintain the YAM and SO-101 stations and run blinded policy comparisons. For LIT, I evaluated how changes in lighting, camera position, and nearby objects affect manipulation.</p>
-        </article>
-        <article>
-          <h3>Teleoperation and demonstration collection</h3>
-          <p>I built a teleoperation pipeline that lets an operator guide a bimanual YAM with two Star Arm 102 leader arms. For BiCAT, I built the SO-101 collection pipeline and recorded demonstrations on both platforms.</p>
-        </article>
-        <article>
-          <h3>Adaptive memory for surgical video segmentation</h3>
-          <p>At NUS, I designed learned and reinforcement-learning controllers to decide which frames SAM2 should keep in memory. I tested their effects on segmentation accuracy and inference speed using EndoVis17 and EndoVis18.</p>
-        </article>
-      </div>
+    <section id="research" class="notes">
+      <h2>Research Experience</h2>
+      <h3>MAGIC Lab, National University of Singapore</h3>
+      <p>Research Intern · Aug 2026–Present<br>Advised by <a href="https://jiafei1224.github.io/">Prof. Jiafei Duan</a></p>
+      <p>I evaluate robot policies on physical hardware and collect manipulation demonstrations. I built a teleoperation pipeline that lets an operator control a bimanual YAM robot with two Star Arm 102 leader arms.</p>
     </section>
 
     <section id="education">
       <h2>Education</h2>
-      <div class="degree"><h3>Nanyang Technological University</h3><span>2026–present</span><p>Master of Computing in Applied Artificial Intelligence</p></div>
-      <div class="degree"><h3>National University of Singapore</h3><span>2022–2026</span><p>Bachelor of Computing in Computer Science, minor in Mathematics<br>Science and Technology Merit Scholarship</p></div>
+      <div class="degree"><h3>Nanyang Technological University (NTU)</h3><span>2026–Present</span><p>Master of Computing in Applied Artificial Intelligence (MCAAI)</p></div>
+      <div class="degree"><h3>National University of Singapore (NUS)</h3><span>2022–2026</span><p>Bachelor of Computing in Computer Science, Minor in Mathematics<br>Science and Technology Merit Scholarship</p></div>
     </section>
   </main>
   <footer><a href="#top">Back to top ↑</a></footer>
