@@ -20,7 +20,24 @@ a:hover { text-decoration: underline; }
 a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 .skip { position: absolute; top: -5rem; background: var(--paper); }
 .skip:focus { top: 0; }
-.profile { padding: clamp(24px, 4vw, 48px) 0 22px; }
+.profile { display: flow-root; padding: clamp(24px, 4vw, 48px) 0 22px; }
+.portrait {
+  float: right;
+  position: relative;
+  overflow: hidden;
+  width: clamp(88px, 18vw, 142px);
+  aspect-ratio: 4 / 5;
+  margin: 0 0 8px clamp(12px, 3vw, 24px);
+  border-radius: 6px;
+}
+.portrait img {
+  position: absolute;
+  width: 270%;
+  height: auto;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+}
 h1, h2, h3, p { margin: 0; }
 h1, h2 { font-family: Georgia, serif; letter-spacing: -.035em; font-weight: 500; }
 h1 { font-size: clamp(34px, 4.4vw, 45px); line-height: 1.12; }
